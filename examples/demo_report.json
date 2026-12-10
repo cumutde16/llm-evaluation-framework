@@ -1,0 +1,242 @@
+{
+  "reference": {
+    "coverage": 1,
+    "passed": 12,
+    "total_cases": 12,
+    "accuracy": 1,
+    "binary": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "invalid": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "telemetry": {
+      "latency_ms": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      },
+      "input_tokens": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      },
+      "output_tokens": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      },
+      "cost_usd": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      }
+    },
+    "missing": [],
+    "rows": [
+      {
+        "id": "e1",
+        "kind": "exact",
+        "passed": true,
+        "response": "96"
+      },
+      {
+        "id": "e2",
+        "kind": "exact",
+        "passed": true,
+        "response": "17:00"
+      },
+      {
+        "id": "e3",
+        "kind": "exact",
+        "passed": true,
+        "response": "Wasser"
+      },
+      {
+        "id": "e4",
+        "kind": "exact",
+        "passed": true,
+        "response": "UNKNOWN"
+      },
+      {
+        "id": "j1",
+        "kind": "json",
+        "passed": true,
+        "response": "{\"city\":\"Essen\",\"active\":true}"
+      },
+      {
+        "id": "j2",
+        "kind": "json",
+        "passed": true,
+        "response": "[1,2]"
+      },
+      {
+        "id": "j3",
+        "kind": "json",
+        "passed": true,
+        "response": "{\"count\":0}"
+      },
+      {
+        "id": "j4",
+        "kind": "json",
+        "passed": true,
+        "response": "{\"status\":\"pending\"}"
+      },
+      {
+        "id": "b1",
+        "kind": "binary",
+        "passed": true,
+        "response": "yes",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "id": "b2",
+        "kind": "binary",
+        "passed": true,
+        "response": "no",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "id": "b3",
+        "kind": "binary",
+        "passed": true,
+        "response": "yes",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "id": "b4",
+        "kind": "binary",
+        "passed": true,
+        "response": "no",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ]
+  },
+  "flawed": {
+    "coverage": 1,
+    "passed": 7,
+    "total_cases": 12,
+    "accuracy": 0.5833333333333334,
+    "binary": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 1,
+      "invalid": 0,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5
+    },
+    "telemetry": {
+      "latency_ms": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      },
+      "input_tokens": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      },
+      "output_tokens": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      },
+      "cost_usd": {
+        "observations": 0,
+        "mean": null,
+        "total": null
+      }
+    },
+    "missing": [],
+    "rows": [
+      {
+        "id": "e1",
+        "kind": "exact",
+        "passed": true,
+        "response": "96"
+      },
+      {
+        "id": "e2",
+        "kind": "exact",
+        "passed": true,
+        "response": "17:00"
+      },
+      {
+        "id": "e3",
+        "kind": "exact",
+        "passed": true,
+        "response": "Wasser"
+      },
+      {
+        "id": "e4",
+        "kind": "exact",
+        "passed": false,
+        "response": "Alice"
+      },
+      {
+        "id": "j1",
+        "kind": "json",
+        "passed": false,
+        "response": "{\"city\":\"Essen\",\"active\":1}"
+      },
+      {
+        "id": "j2",
+        "kind": "json",
+        "passed": true,
+        "response": "[1, 2]"
+      },
+      {
+        "id": "j3",
+        "kind": "json",
+        "passed": false,
+        "response": "```json\n{\"count\":0}\n```"
+      },
+      {
+        "id": "j4",
+        "kind": "json",
+        "passed": true,
+        "response": "{\"status\": \"pending\"}"
+      },
+      {
+        "id": "b1",
+        "kind": "binary",
+        "passed": true,
+        "response": "yes",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "id": "b2",
+        "kind": "binary",
+        "passed": false,
+        "response": "yes",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "id": "b3",
+        "kind": "binary",
+        "passed": false,
+        "response": "no",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "id": "b4",
+        "kind": "binary",
+        "passed": true,
+        "response": "no",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ]
+  }
+}
