@@ -1,0 +1,50 @@
+[
+  {
+    "id": "e1",
+    "response": "96"
+  },
+  {
+    "id": "e2",
+    "response": "17:00"
+  },
+  {
+    "id": "e3",
+    "response": "Wasser"
+  },
+  {
+    "id": "e4",
+    "response": "Alice"
+  },
+  {
+    "id": "j1",
+    "response": "{\"city\":\"Essen\",\"active\":1}"
+  },
+  {
+    "id": "j2",
+    "response": "[1, 2]"
+  },
+  {
+    "id": "j3",
+    "response": "```json\n{\"count\":0}\n```"
+  },
+  {
+    "id": "j4",
+    "response": "{\"status\": \"pending\"}"
+  },
+  {
+    "id": "b1",
+    "response": "yes"
+  },
+  {
+    "id": "b2",
+    "response": "yes"
+  },
+  {
+    "id": "b3",
+    "response": "no"
+  },
+  {
+    "id": "b4",
+    "response": "no"
+  }
+]
