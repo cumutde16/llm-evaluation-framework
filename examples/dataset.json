@@ -1,0 +1,84 @@
+[
+  {
+    "id": "e1",
+    "kind": "exact",
+    "prompt": "What is 12 × 8? Answer only with a number.",
+    "expected": "96"
+  },
+  {
+    "id": "e2",
+    "kind": "exact",
+    "prompt": "Context: The fictional office closes at 17:00. When does it close? Answer HH:MM.",
+    "expected": "17:00"
+  },
+  {
+    "id": "e3",
+    "kind": "exact",
+    "prompt": "Return only the German word for water.",
+    "expected": "Wasser"
+  },
+  {
+    "id": "e4",
+    "kind": "exact",
+    "prompt": "Context: The report lists no author. If unknown answer UNKNOWN. Who wrote it?",
+    "expected": "UNKNOWN"
+  },
+  {
+    "id": "j1",
+    "kind": "json",
+    "prompt": "Return JSON object with city Essen and active true.",
+    "expected": {
+      "city": "Essen",
+      "active": true
+    }
+  },
+  {
+    "id": "j2",
+    "kind": "json",
+    "prompt": "Return JSON array of integers 1 and 2.",
+    "expected": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "j3",
+    "kind": "json",
+    "prompt": "Return JSON object with count 0.",
+    "expected": {
+      "count": 0
+    }
+  },
+  {
+    "id": "j4",
+    "kind": "json",
+    "prompt": "Return JSON object with status pending.",
+    "expected": {
+      "status": "pending"
+    }
+  },
+  {
+    "id": "b1",
+    "kind": "binary",
+    "prompt": "Context: The fictional train leaves at 8. Claim: It leaves at 8. Is the claim supported? yes/no",
+    "expected": "yes"
+  },
+  {
+    "id": "b2",
+    "kind": "binary",
+    "prompt": "Context: The fictional train leaves at 8. Claim: It leaves at 9. Is the claim supported? yes/no",
+    "expected": "no"
+  },
+  {
+    "id": "b3",
+    "kind": "binary",
+    "prompt": "Context: Ada owns a blue bike. Claim: Ada owns a bike. Is the claim supported? yes/no",
+    "expected": "yes"
+  },
+  {
+    "id": "b4",
+    "kind": "binary",
+    "prompt": "Context: The package weighs 2 kg. Claim: It costs 5 euros. Is the claim supported? yes/no",
+    "expected": "no"
+  }
+]
